@@ -1,0 +1,21 @@
+id,nombre,apellido,edad,email,ciudad,pais,telefono
+1,Carlos,Mendez,34,carlos.mendez@example.com,Cancun,Mexico,+52-998-123-4567
+2,Ana,Rodriguez,28,ana.rodriguez@example.com,Bogota,Colombia,+57-301-234-5678
+3,Juan,Perez,41,juan.perez@example.com,Madrid,España,+34-612-345-678
+4,Laura,Gomez,22,laura.gomez@example.com,Lima,Peru,+51-987-456-321
+5,Pedro,Hernandez,37,pedro.hernandez@example.com,Monterrey,Mexico,+52-811-567-2345
+6,Sofia,Lopez,30,sofia.lopez@example.com,Buenos Aires,Argentina,+54-911-6789-1234
+7,Diego,Martinez,26,diego.martinez@example.com,Santiago,Chile,+56-912-345-678
+8,Valeria,Ramirez,33,valeria.ramirez@example.com,Guadalajara,Mexico,+52-333-456-7890
+9,Miguel,Castro,45,miguel.castro@example.com,La Habana,Cuba,+53-521-234-5678
+10,Lucia,Torres,29,lucia.torres@example.com,Sevilla,España,+34-622-789-456
+11,Andres,Vargas,39,andres.vargas@example.com,Quito,Ecuador,+593-99-123-4567
+12,Paula,Silva,24,paula.silva@example.com,Sao Paulo,Brasil,+55-11-91234-5678
+13,Jorge,Ortega,51,jorge.ortega@example.com,Tijuana,Mexico,+52-664-345-6789
+14,Camila,Reyes,27,camila.reyes@example.com,San Jose,Costa Rica,+506-8888-1234
+15,Ricardo,Morales,36,ricardo.morales@example.com,Panama City,Panama,+507-6123-4567
+16,Elena,Navarro,31,elena.navarro@example.com,Valencia,España,+34-633-222-111
+17,Fernando,Rojas,42,fernando.rojas@example.com,Asuncion,Paraguay,+595-981-234-567
+18,Natalia,Delgado,23,natalia.delgado@example.com,Merida,Mexico,+52-999-456-1234
+19,Roberto,Suarez,48,roberto.suarez@example.com,Montevideo,Uruguay,+598-91-234-567
+20,Daniela,Fuentes,35,daniela.fuentes@example.com,La Paz,Bolivia,+591-7123-4567
